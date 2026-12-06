@@ -1,5 +1,8 @@
 name: 'Upload build to AWS S3'
 description: 'Upload build to AWS S3'
+branding:
+  icon: 'upload-cloud'
+  color: 'orange'
 inputs:
   bucket:
     description: 'Name of the AWS bucket.'
